@@ -27,7 +27,7 @@ ipconfig
 IPv4-адрес. . . . . . . . . . . . : 192.168.1.39
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image.png)
+![image.png](images/image.png)
 
 ### Выполнение сканирования
 
@@ -37,7 +37,7 @@ IPv4-адрес. . . . . . . . . . . . : 192.168.1.39
 nmap 192.168.1.39
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 1.png)
+![image.png](images/image1.png)
 
 ### Результаты
 
@@ -59,7 +59,7 @@ Nmap определил открытые TCP-порты и их состояни
 nmap -sV 192.168.1.39
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 2.png)
+![image.png](images/image2.png)
 
 ### Полученные данные
 
@@ -89,7 +89,7 @@ nmap -sV 192.168.1.39
 nmap 192.168.1.39/24
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 3.png)
+![image.png](images/image3.png)
 
 ### Найденные устройства
 
@@ -111,7 +111,7 @@ nmap 192.168.1.39/24
 nmap -sS 192.168.1.39
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 4.png)
+![image.png](images/image4.png)
 
 ### TCP Connect сканирование
 
@@ -121,7 +121,7 @@ nmap -sS 192.168.1.39
 nmap -sT 192.168.1.39
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 5.png)
+![image.png](images/image5.png)
 
 ### Сравнение
 
@@ -150,7 +150,7 @@ SYN-сканирование работает быстрее и менее за�
 http://example.com
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 6.png)
+![image.png](images/image6.png)
 
 ### Анализ
 
@@ -172,7 +172,7 @@ Wireshark позволяет анализировать HTTP-запросы и �
 http
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 7.png)
+![image.png](images/image7.png)
 
 ### DNS-фильтр
 
@@ -180,7 +180,7 @@ http
 dns
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 8.png)
+![image.png](images/image8.png)
 
 ### Фильтр по IP
 
@@ -188,7 +188,7 @@ dns
 ip.addr == 192.168.1.39
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 9.png)
+![image.png](images/image9.png)
 
 ### Фильтр по порту
 
@@ -196,7 +196,7 @@ ip.addr == 192.168.1.39
 tcp.port == 80
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 10.png)
+![image.png](images/image10.png)
 
 ### Комбинированный фильтр
 
@@ -204,7 +204,7 @@ tcp.port == 80
 http && ip.addr == 192.168.1.15
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 11.png)
+![image.png](images/image11.png)
 
 Фильтры позволяют быстро находить нужный сетевой трафик.
 
@@ -216,7 +216,7 @@ http && ip.addr == 192.168.1.15
 nslookup google.com
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 12.png)
+![image.png](images/image12.png)
 
 ### Анализ DNS
 
@@ -242,19 +242,19 @@ nslookup google.com
 
 Клиент отправляет SYN-пакет.
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 13.png)
+![image.png](images/image13.png)
 
 #### SYN-ACK
 
 Сервер отвечает SYN-ACK.
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 14.png)
+![image.png](images/image14.png)
 
 #### ACK
 
 Клиент подтверждает соединение.
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 15.png)
+![image.png](images/image15.png)
 
 ### Номера последовательности
 
@@ -268,7 +268,7 @@ nslookup google.com
 
 Были обнаружены пакеты FIN/ACK.
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 16.png)
+![image.png](images/image16.png)
 
 # Часть 3. Анализ сетевых атак
 
@@ -296,7 +296,7 @@ host 192.168.1.149
 nmap -sS 192.168.56.101
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 17.png)
+![image.png](images/image17.png)
 
 ## Этап 3.3 — Анализ SYN-пакетов
 
@@ -306,7 +306,7 @@ nmap -sS 192.168.56.101
 tcp.flags.syn == 1 and tcp.flags.ack == 0
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 18.png)
+![image.png](images/image18.png)
 
 ### Фильтр ответов
 
@@ -346,7 +346,7 @@ nmap -sU 192.168.1.149
 udp
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 19.png)
+![image.png](images/image19.png)
 
 ### FIN Scan
 
@@ -360,7 +360,7 @@ nmap -sF 192.168.1.149
 tcp.flags.fin == 1
 ```
 
-![image.png](Практическая работа по изучению инструментов Nmap и Wireshark/image 20.png)
+![image.png](images/image20.png)
 
 # Вывод
 
